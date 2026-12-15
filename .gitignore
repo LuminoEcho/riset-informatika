@@ -1,0 +1,19 @@
+# Berkas sementara Python
+__pycache__/
+*.pyc
+
+# Cadangan dan berkas kerja
+*.bak
+*.bak2
+*.tmp
+*.docx.sebelum_audit*
+
+# Berkas kunci Word
+~$*
+
+# Video presentasi berukuran 308 MB, melewati batas 100 MB GitHub
+UAS/video/
+
+# Sistem operasi
+Thumbs.db
+.DS_Store
